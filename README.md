@@ -76,6 +76,12 @@ I have a technical background in Systems Analysis and Development and enjoy lear
 
 ---
 
+### 🌐 Portfólio / Portfolio
+- **[DevPortfolio (Live)](https://portifolio-six-kappa-92.vercel.app/)** — Next.js, TypeScript, Tailwind CSS & Framer Motion
+- **[Código-fonte no GitHub](https://github.com/gustavomelosilva-dev/portifolio)**
+
+---
+
 <div align="center">
 
 **"Great software is built through curiosity, consistency and continuous learning."**
