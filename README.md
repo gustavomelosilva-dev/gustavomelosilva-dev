@@ -8,7 +8,7 @@
 Building digital solutions through code, creativity and continuous learning.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gustavomelosilva-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gustavo-software-br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavomelosilva-dev/)
 
 </div>
 
@@ -72,7 +72,7 @@ I have a technical background in Systems Analysis and Development and enjoy lear
 ## 📫 Connect with me
 
 - GitHub: [@gustavomelosilva-dev](https://github.com/gustavomelosilva-dev)
-- LinkedIn: [Gustavo Melo Silva](https://linkedin.com/in/gustavo-software-br/)
+- LinkedIn: [Gustavo Melo Silva](https://www.linkedin.com/in/gustavomelosilva-dev/)
 
 ---
 
